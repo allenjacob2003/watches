@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoLux Watches | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">ChronoLux Watches</a>
+      <button class="nav-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Watches</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+      <a class="btn primary" href="contact.html">Order a Watch</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-video">
+        <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=1600&q=80">
+          <source src="https://cdn.coverr.co/videos/coverr-luxury-watch-1598/1080p.mp4" type="video/mp4" />
+        </video>
+        <div class="overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Precision timepieces • Premium craftsmanship</p>
+        <h1>Timeless design, engineered for every moment.</h1>
+        <p>
+          ChronoLux Watches curates modern classics, sport-ready models, and luxury statements for
+          professionals, students, and families who value style and reliability.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="contact.html">Order a Watch</a>
+          <a class="btn ghost" href="services.html">Explore Watches</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" id="highlights">
+      <div class="section-heading">
+        <h2>Precision engineering. Everyday elegance.</h2>
+        <p>We blend heritage craftsmanship with modern performance for every lifestyle.</p>
+      </div>
+      <div class="highlight-grid">
+        <article>
+          <h3>Authentic watchmaking</h3>
+          <p>Swiss-inspired movements and durable materials crafted for long-term wear.</p>
+        </article>
+        <article>
+          <h3>Curated collections</h3>
+          <p>Classic, sport, and luxury lines tailored to your lifestyle and budget.</p>
+        </article>
+        <article>
+          <h3>Personalized support</h3>
+          <p>Concierge ordering, strap sizing, and fast delivery with real-time updates.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div>
+        <h2>Join the ChronoLux collectors club</h2>
+        <p>Unlock early releases, member pricing, and complimentary strap upgrades.</p>
+      </div>
+      <a class="btn primary" href="contact.html">Become a Member</a>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="section-heading">
+        <h2>Professionals, collectors, and everyday wearers approve.</h2>
+        <p>Real stories from ChronoLux customers.</p>
+      </div>
+      <div class="testimonial-slider">
+        <div class="testimonial active">
+          <p>“The ChronoLux Classic fits my suits perfectly. Ordering was smooth and delivery was fast.”</p>
+          <h4>— Maya R., Marketing Analyst</h4>
+        </div>
+        <div class="testimonial">
+          <p>“We bought matching sport watches for the family. Great quality and helpful support team.”</p>
+          <h4>— Daniel & Priya, Parents</h4>
+        </div>
+        <div class="testimonial">
+          <p>“I needed a durable watch for travel. The Compass series has exceeded expectations.”</p>
+          <h4>— Olivia C., Consultant</h4>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev" aria-label="Previous testimonial">❮</button>
+          <button class="slider-btn next" aria-label="Next testimonial">❯</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>ChronoLux Watches</h3>
+        <p>Precision timepieces, premium craftsmanship, and concierge-level service.</p>
+      </div>
+      <div>
+        <h4>Showroom</h4>
+        <p>125 Meridian Avenue, Downtown</p>
+        <p>Mon–Sun: 9:00 AM – 8:00 PM</p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form class="newsletter-form" novalidate>
+          <input type="email" name="newsletterEmail" placeholder="Email address" required />
+          <button type="submit" class="btn primary">Subscribe</button>
+          <small class="form-message" aria-live="polite"></small>
+        </form>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 ChronoLux Watches. All rights reserved.</p>
+  </footer>
+
+  <button class="chatbot-toggle" aria-label="Open chatbot">Need Help?</button>
+  <div class="chatbot" aria-hidden="true">
+    <div class="chatbot-header">
+      <h4>ChronoLux Concierge</h4>
+      <button class="chatbot-close" aria-label="Close chatbot">×</button>
+    </div>
+    <div class="chatbot-body">
+      <p>Hi! 👋 Ask about watch recommendations, shipping, or sizing.</p>
+      <button class="chip">Best sellers</button>
+      <button class="chip">Shipping times</button>
+      <button class="chip">Strap sizing</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

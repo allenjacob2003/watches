@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoLux Watches | Order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">ChronoLux Watches</a>
+      <button class="nav-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Watches</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="index.html#testimonials">Reviews</a></li>
+      </ul>
+      <a class="btn primary" href="services.html">Browse Watches</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">Place an order</p>
+        <h1>Order your watch in minutes.</h1>
+        <p>
+          Share your details and preferred model. Our concierge will confirm sizing, pricing, and delivery.
+        </p>
+      </div>
+      <div class="page-hero-card">
+        <h3>Quick contacts</h3>
+        <p>Email: hello@chronolux.com</p>
+        <p>Phone: (555) 456-9821</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-form-wrapper">
+        <h2>Watch order form</h2>
+        <form class="contact-form" novalidate>
+          <label>
+            Full Name
+            <input type="text" name="fullName" placeholder="Your full name" required />
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="name@email.com" required />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" name="phone" placeholder="(555) 000-0000" required />
+          </label>
+          <label>
+            Preferred Model
+            <select name="model" required>
+              <option value="">Select a model</option>
+              <option value="Heritage Classic">Heritage Classic</option>
+              <option value="Cityline Quartz">Cityline Quartz</option>
+              <option value="Summit Sport">Summit Sport</option>
+              <option value="Compass Field">Compass Field</option>
+              <option value="Celeste Automatic">Celeste Automatic</option>
+              <option value="Vanguard Chronograph">Vanguard Chronograph</option>
+            </select>
+          </label>
+          <label>
+            Order Notes
+            <textarea name="message" rows="5" placeholder="Sizing, gift message, delivery window" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">Place Order</button>
+          <small class="form-message" aria-live="polite"></small>
+        </form>
+      </div>
+      <div class="map-card">
+        <h3>Visit the showroom</h3>
+        <p>125 Meridian Avenue, Downtown</p>
+        <div class="map-placeholder">
+          <span>Showroom Map</span>
+        </div>
+        <p>In-store sizing and same-day pickup available.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>ChronoLux Watches</h3>
+        <p>Precision timepieces, premium craftsmanship, and concierge-level service.</p>
+      </div>
+      <div>
+        <h4>Showroom</h4>
+        <p>125 Meridian Avenue, Downtown</p>
+        <p>Mon–Sun: 9:00 AM – 8:00 PM</p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form class="newsletter-form" novalidate>
+          <input type="email" name="newsletterEmail" placeholder="Email address" required />
+          <button type="submit" class="btn primary">Subscribe</button>
+          <small class="form-message" aria-live="polite"></small>
+        </form>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 ChronoLux Watches. All rights reserved.</p>
+  </footer>
+
+  <button class="chatbot-toggle" aria-label="Open chatbot">Need Help?</button>
+  <div class="chatbot" aria-hidden="true">
+    <div class="chatbot-header">
+      <h4>ChronoLux Concierge</h4>
+      <button class="chatbot-close" aria-label="Close chatbot">×</button>
+    </div>
+    <div class="chatbot-body">
+      <p>Hi! 👋 Ask about watch recommendations, shipping, or sizing.</p>
+      <button class="chip">Best sellers</button>
+      <button class="chip">Shipping times</button>
+      <button class="chip">Strap sizing</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
